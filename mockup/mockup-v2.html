@@ -1,0 +1,94 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif;background:#EDE4D6;color:#3A3530;padding:56px;width:2450px}
+h1{font-size:40px;font-weight:800}.lead{font-size:18px;color:#7A7067;margin:8px 0 36px}
+.lane{display:flex;gap:70px;align-items:flex-start}
+.col{width:390px}.col h2{font-size:18px;margin-bottom:6px}.why{font-size:14px;color:#7A7067;line-height:1.4;min-height:78px;margin-bottom:14px}
+.ph{width:390px;height:844px;background:#F6F1E9;border:6px solid #D9CDBB;border-radius:40px;padding:28px 20px 24px;display:flex;flex-direction:column;gap:13px;overflow:hidden}
+.hd b{font-size:22px;display:block}.hd span,.mute{font-size:13px;color:#7A7067}
+.card{background:#FFFDF9;border:1px solid #E6DCCD;border-radius:20px;padding:15px;display:flex;flex-direction:column;gap:8px}
+.teal{background:#E3F2EF;border-color:#E3F2EF}.best{background:#E3F2EF;border:2px solid #2F8F83}.amb{background:#FBEFDD;border-color:#EBCB98}
+.row{display:flex;gap:8px}.row>*{flex:1}.al{align-items:center}
+.lbl{font-size:12px;font-weight:700}.tl{color:#2F8F83}.am{color:#B8741F}
+.big{font-size:26px;font-weight:800}.huge{font-size:34px;font-weight:800}
+.chip{border:1px solid #E6DCCD;background:#FFFDF9;border-radius:999px;padding:8px 12px;font-size:13px;font-weight:600;text-align:center;white-space:nowrap}
+.chip.on{border:2px solid #2F8F83;background:#E3F2EF;color:#2F8F83}
+.chip.sub{border-radius:16px;font-size:15px}.chip small{display:block;font-weight:400;font-size:12px;color:#7A7067}
+.btn{border-radius:16px;padding:15px;text-align:center;font-weight:700;font-size:16px;background:#2F8F83;color:#fff}
+.btn.sec{background:#FFFDF9;color:#3A3530;border:1px solid #E6DCCD}.btn.dis{opacity:.5}
+.field{background:#FFFDF9;border:1px solid #E6DCCD;border-radius:12px;padding:12px 14px;font-size:16px;font-weight:500;display:flex;justify-content:space-between}
+.field.on{border:2px solid #2F8F83}
+.track{height:10px;border-radius:5px;background:#E6DCCD}.track i{display:block;height:10px;border-radius:5px}
+.pill{display:inline-block;align-self:flex-start;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700}
+.sp{flex:1}.t14{font-size:14px;line-height:1.4}.t15{font-size:15px;font-weight:700}
+.nl{display:flex;gap:6px;align-items:center;font-size:12px;color:#7A7067}.nl b{border-radius:6px;padding:3px 8px;background:#E6DCCD;color:#7A7067}.nl b.on{background:#2F8F83;color:#fff}
+.bars{display:flex;align-items:flex-end;gap:8px;height:120px}.bars div{flex:1;text-align:center;font-size:12px;color:#7A7067}.bars i{display:block;width:18px;margin:0 auto 6px;border-radius:5px;background:#CFC3B2}
+svg{flex:none}
+</style></head><body>
+<h1>SugarTrack Revisi v2 · Mockup</h1>
+<p class="lead">Dari evaluasi survei dan uji prototipe (7 responden dianalisis). Belum di-deploy ke prototipe live.</p>
+<div class="lane">
+
+<div class="col"><h2>1. Porsi + edit gram</h2><p class="why">Masukan responden: gram gula sebaiknya bisa diedit. Bug "perkiraan gula" yang ketutup tombol sekarang dipindah masuk ke kartu.</p>
+<div class="ph">
+<div class="hd"><b>Teh melati kemasan</b><span>Kemasan 500 ml · 2 sajian</span></div>
+<div class="card" style="flex-direction:row;align-items:center;gap:12px"><svg width="56" height="56" viewBox="0 0 64 64"><path d="M32 6L56 18V46L32 58L8 46V18Z" fill="#F4D58D" stroke="#8A6A4F" stroke-width="3" stroke-linejoin="round"/><path d="M8 18L32 30L56 18" fill="none" stroke="#8A6A4F" stroke-width="3" stroke-linejoin="round"/><path d="M32 30V58" stroke="#8A6A4F" stroke-width="3"/><circle cx="17" cy="37" r="2.6" fill="#3A3530"/><circle cx="25" cy="40" r="2.6" fill="#3A3530"/><path d="M17 45C19 48 23 48 25 46" stroke="#3A3530" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg><p class="t14">1 kemasan isinya 2 sajian. Kalau habis 1 botol, gulanya 2 kali lipat.</p></div>
+<div class="row"><div class="card teal" style="gap:2px"><span class="lbl tl">Per sajian</span><span class="big">12 g</span><span class="mute">per 250 ml</span></div><div class="card" style="gap:2px"><span class="lbl">Per kemasan</span><span class="big">24 g</span><span class="mute">per 500 ml</span></div></div>
+<b style="font-size:16px">Berapa yang kamu minum?</b>
+<div class="row"><div class="chip sub">125 ml<small>½ sajian</small></div><div class="chip sub">250 ml<small>1 sajian</small></div><div class="chip sub on">500 ml<small>1 kemasan</small></div></div>
+<div class="card"><span class="mute" style="font-weight:600">Gula yang diminum</span>
+<div class="row al" style="justify-content:flex-start"><span class="huge" style="flex:none">24 g</span><span class="mute" style="flex:none">48% dari batas 50 g</span></div>
+<div class="field on" style="background:#F6F1E9;font-size:14px"><span>Angka beda dari label? Ubah gram</span><b class="tl">Ubah</b></div>
+<div class="nl"><b>A</b><b class="on">B</b><b>C</b><b>D</b>perkiraan Nutri-Level</div></div>
+<div class="sp"></div>
+<div class="row"><div class="btn sec">Kembali</div><div class="btn">Simpan</div></div>
+</div></div>
+
+<div class="col"><h2>2. Produk tidak ketemu</h2><p class="why">Masukan: cari "fruit tea blackcurrant" tidak ketemu, scan belum jalan, jadi user terpaksa pilih minuman lain.</p>
+<div class="ph">
+<div class="hd"><b>Tambah minuman</b></div>
+<div class="field on"><span>fruit tea blackcurrant</span><span class="mute" style="font-weight:600">Hapus</span></div>
+<div style="display:flex;gap:8px"><span class="chip on">Semua</span><span class="chip">Kemasan</span><span class="chip">Menu kafe</span><span class="chip">Favorit</span></div>
+<div class="card" style="align-items:center;text-align:center;padding:24px 16px;gap:10px"><svg width="56" height="56" viewBox="0 0 64 64"><path d="M32 6L56 18V46L32 58L8 46V18Z" fill="#F4D58D" stroke="#8A6A4F" stroke-width="3" stroke-linejoin="round"/><path d="M8 18L32 30L56 18" fill="none" stroke="#8A6A4F" stroke-width="3" stroke-linejoin="round"/><path d="M32 30V58" stroke="#8A6A4F" stroke-width="3"/><circle cx="17" cy="37" r="2.6" fill="#3A3530"/><circle cx="25" cy="40" r="2.6" fill="#3A3530"/><path d="M17 45C19 48 23 48 25 46" stroke="#3A3530" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg><b style="font-size:18px">Belum ada di daftar kami</b><p class="t14 mute" style="font-size:14px">Tetap bisa dicatat. Masukkan gula dari label, atau pilih minuman mirip lalu ubah gramnya.</p><div class="btn" style="align-self:stretch">+ Input manual</div><div class="btn sec" style="align-self:stretch">Scan label gizi (beta)</div></div>
+<b class="mute" style="font-size:14px">Mirip dengan pencarianmu</b>
+<div class="card" style="flex-direction:row;align-items:center"><div style="flex:1"><div class="t15">Teh rasa buah kemasan</div><div class="mute">350 ml · perkiraan</div></div><b class="tl" style="font-size:13px">Pilih + ubah</b></div>
+<div class="card" style="flex-direction:row;align-items:center"><div style="flex:1"><div class="t15">Teh rasa blackcurrant (kafe)</div><div class="mute">Regular · perkiraan</div></div><b class="tl" style="font-size:13px">Pilih + ubah</b></div>
+</div></div>
+
+<div class="col"><h2>3. Input manual + sugar level</h2><p class="why">Gram bisa diisi sendiri. Minuman kafe butuh sugar level, ukuran, dan topping. Toggle tegas per sajian vs per kemasan.</p>
+<div class="ph">
+<div class="hd"><b>Input manual</b><span>Isi sesuai label atau pesananmu</span></div>
+<span class="mute" style="font-weight:600">Nama minuman</span><div class="field">Teh rasa blackcurrant</div>
+<div class="row"><div><span class="mute" style="font-weight:600">Volume</span><div class="field" style="margin-top:6px">350 ml</div></div><div><span class="mute" style="font-weight:600">Gula di label</span><div class="field on" style="margin-top:6px"><b>28 g</b></div></div></div>
+<span class="mute" style="font-weight:600">Angka gula di label untuk</span>
+<div class="row"><span class="chip">1 sajian</span><span class="chip on">1 kemasan</span></div>
+<span class="mute" style="font-weight:600">Khusus menu kafe</span>
+<div class="row" style="gap:6px"><span class="chip">0%</span><span class="chip">25%</span><span class="chip on">50%</span><span class="chip">75%</span><span class="chip">100%</span></div>
+<div class="row"><span class="chip on">Regular</span><span class="chip">Large</span><span class="chip">+ Topping</span></div>
+<div class="card amb" style="gap:2px"><span class="lbl am">Total yang dicatat</span><b style="font-size:22px">28 g · 56% batas harian</b></div>
+<div class="sp"></div><div class="btn">Simpan ke Riwayat</div>
+</div></div>
+
+<div class="col"><h2>4. Bandingkan sampai 3</h2><p class="why">Skor terendah di uji prototipe (mean 4,00, ada skor 2 karena terasa sempit). Layout lebih lega, bisa 3 minuman.</p>
+<div class="ph">
+<div class="hd"><b>Bandingkan</b><span>Bisa sampai 3 minuman · per porsi yang kamu pilih</span></div>
+<div class="card best"><div class="row al"><div><div class="t15">Teh kemasan less sugar</div><div class="mute">500 ml</div></div><b class="tl" style="flex:none;font-size:22px">12 g</b></div><div class="track"><i style="width:30%;background:#2F8F83"></i></div><span class="pill" style="background:#2F8F83;color:#fff">Gula paling rendah</span></div>
+<div class="card"><div class="row al"><div><div class="t15">Kopi susu gula aren</div><div class="mute">Regular · perkiraan</div></div><b style="flex:none;font-size:22px">20 g</b></div><div class="track"><i style="width:50%;background:#9C8B7A"></i></div></div>
+<div class="card"><div class="row al"><div><div class="t15">Boba milk tea</div><div class="mute">Large · perkiraan</div></div><b style="flex:none;font-size:22px">38 g</b></div><div class="track"><i style="width:95%;background:#B8741F"></i></div></div>
+<div class="card amb"><p class="t14" style="font-weight:500">Pilih teh less sugar = hemat 26 g dibanding boba, setara 52% batas harian.</p></div>
+<div class="btn sec dis">+ Tambah minuman (3/3)</div>
+</div></div>
+
+<div class="col"><h2>5. Beranda: dashboard + peringatan</h2><p class="why">Fitur paling diminta: peringatan (6 dari 7) dan dashboard harian (5 dari 7). Gram dan persen tampil bareng, ada catat cepat.</p>
+<div class="ph">
+<div class="hd"><b>Hai, Nadia</b><span>Rabu, 25 November</span></div>
+<div class="card"><div class="row al" style="justify-content:flex-start"><span class="huge" style="flex:none">24 g</span><span class="mute" style="flex:none">48% dari batas 50 g</span></div><div class="track"><i style="width:48%;background:#2F8F83"></i></div><b style="font-size:14px">Sisa 26 g dari target pribadimu</b><span class="pill" style="background:#E3F2EF;color:#2F8F83">Di bawah target</span></div>
+<div class="card amb" style="gap:4px"><span class="lbl am">Contoh peringatan (muncul di 80%)</span><p class="t14" style="font-weight:500">Sudah 40 g hari ini. Minuman berikutnya coba versi less sugar ya.</p></div>
+<b class="t15">Catat cepat</b>
+<div style="display:flex;gap:8px"><span class="chip">Teh melati 500 ml</span><span class="chip">Kopi susu</span><span class="chip on">+ Scan</span></div>
+<div class="card"><b class="t15">Minggu ini</b>
+<div class="bars"><div><i style="height:44px"></i>S</div><div><i style="height:60px"></i>S</div><div><i style="height:36px"></i>R</div><div><i style="height:92px;background:#B8741F"></i><b>K</b></div><div><i style="height:52px"></i>J</div><div><i style="height:24px"></i>S</div><div><i style="height:48px;background:#2F8F83"></i>M</div></div>
+<span class="mute">Kamis paling tinggi: 46 g dari 2 minuman kafe.</span></div>
+</div></div>
+
+</div></body></html>
