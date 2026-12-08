@@ -1,0 +1,37 @@
+bagian,pertanyaan,jawaban,jumlah,n
+cleansing,Respon masuk,,10,10
+cleansing,Lolos syarat mahasiswa aktif BINUS dan usia 18+,Ya,7,10
+cleansing,Lolos syarat mahasiswa aktif BINUS dan usia 18+,Tidak,3,10
+kebiasaan,Frekuensi minum minuman manis per minggu,1-3 kali,6,7
+kebiasaan,Frekuensi minum minuman manis per minggu,4-7 kali,1,7
+kebiasaan,Jenis minuman yang sering diminum (boleh lebih dari satu),Kopi susu,3,7
+kebiasaan,Jenis minuman yang sering diminum (boleh lebih dari satu),Boba,3,7
+kebiasaan,Jenis minuman yang sering diminum (boleh lebih dari satu),Matcha,3,7
+kebiasaan,Jenis minuman yang sering diminum (boleh lebih dari satu),Teh kemasan,2,7
+kebiasaan,Jenis minuman yang sering diminum (boleh lebih dari satu),Minuman sachet,2,7
+kebiasaan,Jenis minuman yang sering diminum (boleh lebih dari satu),Jus,2,7
+kebiasaan,Jenis minuman yang sering diminum (boleh lebih dari satu),Isotonik,2,7
+kebiasaan,Tempat beli (boleh lebih dari satu),Minimarket,3,7
+kebiasaan,Tempat beli (boleh lebih dari satu),Kafe,2,7
+kebiasaan,Tempat beli (boleh lebih dari satu),Pesan antar,2,7
+pengetahuan,Tahu batas gula harian yang dianjurkan,Tidak,4,7
+pengetahuan,Tahu batas gula harian yang dianjurkan,Ya,3,7
+aplikasi,Pernah pakai aplikasi pencatat makanan atau minuman,Belum,6,7
+aplikasi,Pernah pakai aplikasi pencatat makanan atau minuman,Pernah,1,7
+aplikasi,Waktu maksimal untuk mencatat 1 minuman,Kurang dari 10 detik,1,7
+aplikasi,Waktu maksimal untuk mencatat 1 minuman,10-30 detik,5,7
+aplikasi,Waktu maksimal untuk mencatat 1 minuman,30-60 detik,1,7
+aplikasi,Cara mencatat yang diinginkan (boleh lebih dari satu),Pindai label,5,7
+aplikasi,Cara mencatat yang diinginkan (boleh lebih dari satu),Ketik manual,3,7
+aplikasi,Cara mencatat yang diinginkan (boleh lebih dari satu),Pilih dari menu kafe,2,7
+aplikasi,Cara mencatat yang diinginkan (boleh lebih dari satu),Suara,1,7
+aplikasi,Satuan yang paling mudah dipahami,Gram,5,7
+aplikasi,Satuan yang paling mudah dipahami,Persen dari batas harian,2,7
+aplikasi,Fitur yang paling diinginkan (maksimal 2),Peringatan saat mendekati batas,6,7
+aplikasi,Fitur yang paling diinginkan (maksimal 2),Dashboard harian,5,7
+aplikasi,Fitur yang paling diinginkan (maksimal 2),Riwayat,2,7
+aplikasi,Fitur yang paling diinginkan (maksimal 2),Bandingkan,1,7
+hambatan,Hambatan mengurangi minuman manis (jawaban terbuka dikelompokkan),Craving dan rasa,3,7
+hambatan,Hambatan mengurangi minuman manis (jawaban terbuka dikelompokkan),Beli impulsif,2,7
+hambatan,Hambatan mengurangi minuman manis (jawaban terbuka dikelompokkan),Penambah mood,1,7
+hambatan,Hambatan mengurangi minuman manis (jawaban terbuka dikelompokkan),Kurang kesadaran,1,7
