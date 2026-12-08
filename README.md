@@ -43,7 +43,7 @@ Angka gram itu abstrak. "24 g gula" susah dibayangin, tapi 6 kubus gula di atas 
 | <img src="assets/karakter/sipi-senyum.svg" width="64" alt="Sipi"> | Sipi | Beranda dan layar kosong. Gelas yang nyapa kamu tiap buka aplikasi. |
 | <img src="assets/karakter/kubi-jelasin.svg" width="64" alt="Kubi"> | Kubi | Layar porsi. Jelasin beda sajian dan kemasan, juga muncul kalau minuman nggak ketemu. |
 | <img src="assets/karakter/geli-pindai.svg" width="64" alt="Geli"> | Geli | Layar pindai label. |
-| <img src="assets/karakter/ikon-kubus-gula.svg" width="40" alt="Ikon kubus gula"> | Kubus gula | Ikon di kartu porsi, 1 kubus ≈ 4 g. |
+| <img src="assets/karakter/ikon-kubus-gula.svg" width="64" alt="Ikon kubus gula"> | Kubus gula | Ikon di kartu porsi, 1 kubus ≈ 4 g. |
 
 Aturan yang kami pegang: maksimal satu karakter per layar, dan nggak ada animasi perayaan waktu gula naik atau turun. Kami nggak mau aplikasinya terasa menghakimi atau malah bikin orang ngejar angka.
 
