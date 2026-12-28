@@ -108,4 +108,4 @@ Supaya jelas mana yang beneran jalan dan mana yang masih pura-pura:
 - Paling banyak dites di Chrome, di layar 390 × 844 dan di laptop. Safari iOS dan layar sempit sekitar 320 px belum kami cek.
 - Revisi v2 dan v3 belum diuji ulang ke responden. Perubahannya diambil dari feedback v1 dan masukan dosen, tapi belum ada responden yang nyobain versi barunya.
 
-Satu lagi soal proses: rencana awalnya prototipe dibikin di Figma. Di tengah jalan kuota Figma MCP di paket Starter habis, jadi prototipe interaktifnya pindah ke HTML. File Figma kami masih versi lama, dan mockup v2 di folder `mockup/` dibikin terpisah.
+Satu lagi soal proses: rencana awalnya prototipe dibikin di Figma. Di tengah jalan kuota Figma MCP di paket Starter habis, jadi prototipe interaktifnya pindah ke HTML. Mockup v2 di folder `mockup/` dibikin terpisah. [File Figma](https://www.figma.com/design/Nr14CS6Bj1vQIFIFlun5rZ) baru disamakan lagi di v3, tapi belum semua fitur versi HTML ada di sana.

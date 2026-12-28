@@ -36,6 +36,10 @@ Pengenalan suaranya memakai Web Speech API dari browser. Di survei, 1 dari 7 res
 
 Teks yang menyebut video call di SugarCircle dihapus. Interaksinya tetap lewat reaksi sekali ketuk dan voice note singkat.
 
+## Versi Figma
+
+[File Figma](https://www.figma.com/design/Nr14CS6Bj1vQIFIFlun5rZ) punya tiga alur: umum (50 g), wanita (25 g), dan pria (36 g). Suaranya simulasi, dan minuman yang bisa dicatat di alur baru cuma matcha latte 250 ml. Input manual, Fakta & berita, dan Bandingkan sampai 3 minuman cuma ada di versi HTML.
+
 ## Yang belum dites
 
 - Suara asli di berbagai HP dan logat. Yang sudah dicek baru contoh kalimat dan kondisi mikrofon ditolak.
